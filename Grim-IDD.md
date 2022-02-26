@@ -2,11 +2,11 @@
 
 Project Name: _"Grim" Game Development_  |  Developer Name: _Tess Williams_
 
-### IDD Contents:
+## IDD Contents:
 
-* Executive Summary
-* Project Parameters
-* Gameplay Overview
-* UI
+### * Executive Summary
+### * Project Parameters
+### * Gameplay Overview
+### * UI
 
 
