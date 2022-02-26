@@ -19,6 +19,8 @@ My goal is to create a fun yet challenging 2d platform game for a range of age g
 ### High Concept
 ### Unique Selling Point
 
+***
+
 ## Project Parameters
 ### Constraints
 ### Project Duration
@@ -38,4 +40,13 @@ Agile
 ### Software Supported:
 ### Target Audience
 
+***
 
+## Gameplay Overview
+### Core Functionality / Mechanisms
+
+***
+
+## UI
+### UI Philosophy
+### Wireframes
