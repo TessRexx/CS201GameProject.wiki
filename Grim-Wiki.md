@@ -1,4 +1,4 @@
-## Welcome to the Grim wiki!
+### Welcome to the Grim wiki page!
 
 Project Name: "Grim" Game Development
 Developer Name: Tess Williams
