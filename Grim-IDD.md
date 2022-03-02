@@ -53,9 +53,8 @@ The target audience for Grim will be quite broad, appealing to all gender identi
 Recent trends and statistics found online display a large age range of game players from 10-65(at least) and that within New Zealand alone, the average age is 34. With this in mind, the art style and ease of game play should appeal to younger audiences in the learning phases of gaming along with the older demographic who want to enjoy some light-hearted game play at the end of a long day. 
 
 ![image](https://user-images.githubusercontent.com/85091036/156302105-51934386-53bb-4e41-a4b8-a53a6a456520.png)
-[Screenshot from Filmora's Global Statistics](https://filmora.wondershare.com/infographic/video-game-trends-and-stats.html)
 
-[Video Games in New Zealand](https://en.wikipedia.org/wiki/Video_games_in_New_Zealand)
+[Screenshot from Filmora's Global Statistics](https://filmora.wondershare.com/infographic/video-game-trends-and-stats.html) **|** [Video Games in New Zealand](https://en.wikipedia.org/wiki/Video_games_in_New_Zealand)
 ***
 
 ## Gameplay Overview
