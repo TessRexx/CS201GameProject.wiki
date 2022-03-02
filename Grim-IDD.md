@@ -1,6 +1,6 @@
 **Grim Interactive Design Document**
 
-Project Name: _"Grim" Game Development_  |  Developer Name: _Tess Williams_
+Project Name: _"Grim" Game Development_  **|**  Developer Name: _Tess Williams_
 
 ***
 
@@ -17,8 +17,11 @@ Project Name: _"Grim" Game Development_  |  Developer Name: _Tess Williams_
 ### Mission Statement
 My goal is to create a fun and light-hearted 2D platform game for a range of age groups to enjoy. 
 ### High Concept
-Grim is a 2D platform game where you play as a Reaper who was ambushed by a group of golems that stole the souls you were escorting to the afterlife. 
-Your goal is to navigate through three unique levels by avoiding traps and defeating enemies along the way. At the end of each level, you will need to defeat one of the golems to take back a portion of the souls stolen. Once all three golems have been defeated and the souls retrieved, you win the game allowing the Reaper to continue on their original journey. 
+Initially, I knew I wanted to create a 2D Platform game as I enjoy the often simplistic yet effective art style that comes along with them, but I was stuck on a theme and story that I wanted to follow. I quite like spooky things, so after scanning for character inspiration on Craftpix, it finally clicked that I wanted to do something based around the Grim Reaper. Although the Grim Reaper is symbolic of death in many cultures throughout history, I still wanted to maintain a relatively light-hearted environment, hence the concept of Grim was made. 
+
+
+Grim is a 2D platform game where you control a Reaper who was ambushed by a group of golems who stole the souls you were escorting to the afterlife. 
+Your goal is to navigate through three unique levels by avoiding traps and defeating hostile creatures along the way. At the end of each level, you will need to defeat a golem and take back a portion of the souls stolen. 
 
 ### Unique Selling Point
 
@@ -28,9 +31,9 @@ Your goal is to navigate through three unique levels by avoiding traps and defea
 ### Constraints
 
 ### Project Duration
-24.02.22 - 14.04.22  |  This includes the proposal as well as the design and prototype. 
+24.02.22 - 14.04.22  **|**  This includes the proposal as well as the design and prototype. 
 ### Alpha Due
-14.04.22  |  A working prototype will be provided by this date. 
+14.04.22 ** |**  A working prototype will be provided by this date. 
 ### Engine
 Unity Engine
 ### Target Platforms
@@ -48,6 +51,9 @@ $0
 ### Target Audience:
 The target audience for Grim will be quite broad, appealing to all gender identities from the ages of 13+.
 Recent trends and statistics found online display a large age range of game players from 10-65(at least) and that within New Zealand alone, the average age is 34. With this in mind, the art style and ease of game play should appeal to younger audiences in the learning phases of gaming along with the older demographic who want to enjoy some light-hearted game play at the end of a long day. 
+![image](https://user-images.githubusercontent.com/85091036/156302105-51934386-53bb-4e41-a4b8-a53a6a456520.png)
+[Screenshot from Filmora's Global Statistics](https://filmora.wondershare.com/infographic/video-game-trends-and-stats.html)
+[Video Games in New Zealand](https://en.wikipedia.org/wiki/Video_games_in_New_Zealand)
 ***
 
 ## Gameplay Overview
