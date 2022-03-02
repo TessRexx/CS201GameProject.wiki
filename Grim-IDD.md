@@ -17,7 +17,7 @@ Project Name: _"Grim" Game Development_  **|**  Developer Name: _Tess Williams_
 ### Mission Statement
 My goal is to create a fun and light-hearted 2D platform game for a range of age groups to enjoy. 
 ### High Concept
-Initially, I knew I wanted to create a 2D Platform game as I enjoy the often simplistic yet effective art style that comes along with them, but I was stuck on a theme and story that I wanted to follow. I quite like spooky things, so after scanning for character inspiration on Craftpix, it finally clicked that I wanted to do something based around the Grim Reaper. Although the Grim Reaper is symbolic of death in many cultures throughout history, I still wanted to maintain a relatively light-hearted environment, hence the concept of Grim was made. 
+Initially, I knew I wanted to create a 2D Platform game as I enjoy the often simplistic yet effective art style that comes along with them, but I was stuck on a theme and story that I wanted to follow. I quite like spooky things, so after looking through my previously played platform games and scanning for character inspiration on Craftpix, it finally clicked that I wanted to do something based around the Grim Reaper. Although the Grim Reaper is symbolic of death in many cultures throughout history, I still wanted to maintain a relatively light-hearted environment, hence the concept of Grim was made. 
 
 ![image](https://user-images.githubusercontent.com/85091036/156347582-d9a1c47b-8cd9-46cc-9576-f2dabec95d27.png)
 [Platform Inspiration Image: Hollow Knight](https://www.godisageek.com/reviews/hollow-knight-review/)
@@ -37,17 +37,17 @@ Your goal is to navigate through three unique levels by avoiding traps and defea
 ### Alpha Due
 14.04.22 **|**  A working prototype will be provided by this date. 
 ### Engine
-Unity Engine
+Grim will be developed using Unity Game Engine (Version 2021.2.10).
 ### Target Platforms
-Windows
+The target platforms will be Microsoft Windows and macOS.
 ### Primary Programming Language
-C#
+C# will be used to develop Grim via the Visual Studio IDE (2019 Community Version).
 ### Team Size
-1. Dev: Tess Williams.
+Developer: Tess Williams
 ### Project Methodology
-Agile
+The agile methodology will be utilized throughout Grim's development process due to it's adaptable increments.
 ### Budget:
-$0
+Not Applicable
 ### Software Supported:
 
 ### Target Audience:
