@@ -26,7 +26,9 @@ Grim is a 2D platform game where you control a Reaper who was ambushed by a grou
 Your goal is to navigate through three unique levels by avoiding traps and defeating hostile creatures along the way. At the end of each level, you will need to defeat a golem and take back a portion of the souls stolen. 
 
 ### Unique Selling Point
-
+_Short list of favourite features_
+_Short description of your target audience_
+_Anything you can describe briefly that sets it apart from other games_
 ***
 
 ## Project Parameters
@@ -60,6 +62,7 @@ Recent trends and statistics found online display a large age range of game play
 ***
 
 ## Gameplay Overview
+_All rules and/or functionality are outlined. It's clear what the application does, and what the use will do. The sum of all the rules/functionality makes a clear outline for the 6 weeks worth of work. _
 ### Core Functionality / Mechanisms
 
 ***
@@ -67,5 +70,6 @@ Recent trends and statistics found online display a large age range of game play
 ## UI
 
 ### UI Philosophy
-
+Colour ideas,  remain minimalist, non-diegetic ui (health, soul tally)
 ### Wireframes
+_Diagrams show necessary UI in rectangles and text without colour. It's clear what UI is needed and how much on screen real-estate will be required to show it._
