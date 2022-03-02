@@ -33,7 +33,7 @@ Your goal is to navigate through three unique levels by avoiding traps and defea
 ### Project Duration
 24.02.22 - 14.04.22  **|**  This includes the proposal as well as the design and prototype. 
 ### Alpha Due
-14.04.22 ** |**  A working prototype will be provided by this date. 
+14.04.22 **|**  A working prototype will be provided by this date. 
 ### Engine
 Unity Engine
 ### Target Platforms
