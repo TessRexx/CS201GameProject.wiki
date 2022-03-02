@@ -19,6 +19,8 @@ My goal is to create a fun and light-hearted 2D platform game for a range of age
 ### High Concept
 Initially, I knew I wanted to create a 2D Platform game as I enjoy the often simplistic yet effective art style that comes along with them, but I was stuck on a theme and story that I wanted to follow. I quite like spooky things, so after scanning for character inspiration on Craftpix, it finally clicked that I wanted to do something based around the Grim Reaper. Although the Grim Reaper is symbolic of death in many cultures throughout history, I still wanted to maintain a relatively light-hearted environment, hence the concept of Grim was made. 
 
+![image](https://user-images.githubusercontent.com/85091036/156347582-d9a1c47b-8cd9-46cc-9576-f2dabec95d27.png)
+[Platform Inspiration Image: Hollow Knight](https://www.godisageek.com/reviews/hollow-knight-review/)
 
 Grim is a 2D platform game where you control a Reaper who was ambushed by a group of golems who stole the souls you were escorting to the afterlife. 
 Your goal is to navigate through three unique levels by avoiding traps and defeating hostile creatures along the way. At the end of each level, you will need to defeat a golem and take back a portion of the souls stolen. 
