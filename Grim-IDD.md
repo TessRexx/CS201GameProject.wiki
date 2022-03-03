@@ -41,7 +41,11 @@ _Anything you can describe briefly that sets it apart from other games_
 ### Engine
 Grim will be developed using Unity Game Engine (Version 2021.2.10).
 ### Target Platforms
-The target platforms will be Microsoft Windows and macOS.
+Operating System: Windows.
+Ram: 4GB
+CPU: 
+GPU: 
+Memory: 500MB
 ### Primary Programming Language
 C# will be used to develop Grim via the Visual Studio IDE (2019 Community Version).
 ### Team Size
