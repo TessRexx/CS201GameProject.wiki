@@ -75,8 +75,24 @@ Recent trends and statistics found online display a large age range of game play
 ***
 
 ## Gameplay Overview
+To play Grim, you control a Reaper who's goal is to navigate through three unique levels by avoiding traps and defeating hostile creatures along the way. By the end of each level, you would have needed to find a key that will allow you to move on to a boss fight. Here, you will need to defeat a golem and rescue souls that were previously stolen from you.
 
-### Core Functionality / Mechanisms
+### Core Functionality 
+
+### Mechanisms
+W key to climb up ladders and obstacles
+
+A key to move left
+
+S key to climb down ladders and obstacle
+
+D key to move right
+
+Space Bar to jump  
+
+G key to grab items
+
+Left Click to slash 
 
 ***
 
