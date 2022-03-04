@@ -53,6 +53,7 @@ GPU: Nvidia GeForce GTX 560
 C# will be used to develop Grim via the Visual Studio IDE (2019 Community Version).
 ### Team Size
 Developer: Tess Williams
+
 The developer's role will include both level design, programming, and general oversight of the project scheduling and deadlines.
 ### Project Methodology
 The agile methodology will be utilised throughout Grim's development process due to its adaptable increments.
