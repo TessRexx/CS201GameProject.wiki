@@ -26,10 +26,9 @@ Grim is a 2D platform game where you control a Reaper who was ambushed by a grou
 Your goal is to navigate through three unique levels by avoiding traps and defeating hostile creatures along the way. At the end of each level, you will need to defeat a golem and take back a portion of the souls stolen. 
 
 ### Unique Selling Point
-_Short list of favourite features_
-_Short description of your target audience_
-The target audience is quite broad with this game being targeted at any user from age 13+ due to the constant growth of diversified gamers.
-_Anything you can describe briefly that sets it apart from other games_
+Grim will contain a range of features from dangerous obstacles, combat with hostile enemies throughout the levels and boss fights to take back your stolen souls. The target audience is quite extensive as this game will be targeted at any user from ages of 13+ due to the constant growth of diversified gamers. 
+
+With an increase of difficulty throughout platform games, Grim aims to set itself apart by avoiding the frustrating elements of platform games and keeping it simple yet fun for anyone to pick up and play as they please. 
 ***
 
 ## Project Parameters
@@ -42,14 +41,14 @@ At this time, Grim will be limited to only one platform which will be Windows.
 ### Engine
 Grim will be developed using Unity Game Engine (Version 2021.2.10).
 ### Target Platforms
-Operating System: Windows.
-Ram: 4GB
+Operating System: Windows 10.
 
-CPU:
+Memory: 4GB RAM
+
+CPU: Intel CPU Core i7
  
-GPU: 
+GPU: Nvidia GeForce GTX 560
 
-Memory: 500MB
 ### Primary Programming Language
 C# will be used to develop Grim via the Visual Studio IDE (2019 Community Version).
 ### Team Size
@@ -62,6 +61,8 @@ There's no budget imposed as Grim will be created using free community versions 
 ### Software Supported:
 Visual Studio
 Unity
+![image](https://user-images.githubusercontent.com/85091036/156757073-04cba6dc-a9af-4028-8167-e831ee7a35e9.png)
+[Reference Image](https://devblogs.microsoft.com/visualstudio/save-with-the-unity-pro-visual-studio-professional-bundle/)
 ### Target Audience:
 The target audience for Grim will be quite broad, appealing to all gender identities from the ages of 13+.
 Recent trends and statistics found online display a large age range of game players from 10-65(at least) and that within New Zealand alone, the average age is 34. With this in mind, the art style and ease of game play should appeal to younger audiences in the learning phases of gaming along with the older demographic who want to enjoy some light-hearted game play at the end of a long day. 
