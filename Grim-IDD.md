@@ -70,7 +70,7 @@ Recent trends and statistics found online display a large age range of game play
 
 ![image](https://user-images.githubusercontent.com/85091036/156302105-51934386-53bb-4e41-a4b8-a53a6a456520.png)
 
-[Screenshot from Filmora's Global Statistics](https://filmora.wondershare.com/infographic/video-game-trends-and-stats.html) **|** [Video Games in New Zealand](https://en.wikipedia.org/wiki/Video_games_in_New_Zealand)
+[Screenshot from Filmora's Global Statistics](https://filmora.wondershare.com/infographic/video-game-trends-and-stats.html) **|** [New Zealand Game Statistics](https://en.wikipedia.org/wiki/Video_games_in_New_Zealand)
 ***
 
 ## Gameplay Overview
