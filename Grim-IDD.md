@@ -28,12 +28,13 @@ Your goal is to navigate through three unique levels by avoiding traps and defea
 ### Unique Selling Point
 _Short list of favourite features_
 _Short description of your target audience_
+The target audience is quite broad with this game being targeted at any user from age 13+ due to the constant growth of diversified gamers.
 _Anything you can describe briefly that sets it apart from other games_
 ***
 
 ## Project Parameters
 ### Constraints
-
+At this time, Grim will be limited to only one platform which will be Windows.
 ### Project Duration
 24.02.22 - 14.04.22  **|**  This includes the proposal as well as the design and prototype. 
 ### Alpha Due
@@ -43,19 +44,24 @@ Grim will be developed using Unity Game Engine (Version 2021.2.10).
 ### Target Platforms
 Operating System: Windows.
 Ram: 4GB
-CPU: 
+
+CPU:
+ 
 GPU: 
+
 Memory: 500MB
 ### Primary Programming Language
 C# will be used to develop Grim via the Visual Studio IDE (2019 Community Version).
 ### Team Size
 Developer: Tess Williams
+The developer's role will include both level design, programming, and general oversight of the project scheduling and deadlines.
 ### Project Methodology
-The agile methodology will be utilized throughout Grim's development process due to it's adaptable increments.
+The agile methodology will be utilised throughout Grim's development process due to its adaptable increments.
 ### Budget:
-Not Applicable
+There's no budget imposed as Grim will be created using free community versions of both Visual Studio and Unity along with utilizing free assets from Craftpix for character and level design.
 ### Software Supported:
-
+Visual Studio
+Unity
 ### Target Audience:
 The target audience for Grim will be quite broad, appealing to all gender identities from the ages of 13+.
 Recent trends and statistics found online display a large age range of game players from 10-65(at least) and that within New Zealand alone, the average age is 34. With this in mind, the art style and ease of game play should appeal to younger audiences in the learning phases of gaming along with the older demographic who want to enjoy some light-hearted game play at the end of a long day. 
@@ -66,7 +72,7 @@ Recent trends and statistics found online display a large age range of game play
 ***
 
 ## Gameplay Overview
-_All rules and/or functionality are outlined. It's clear what the application does, and what the use will do. The sum of all the rules/functionality makes a clear outline for the 6 weeks worth of work. _
+
 ### Core Functionality / Mechanisms
 
 ***
@@ -76,4 +82,3 @@ _All rules and/or functionality are outlined. It's clear what the application do
 ### UI Philosophy
 Colour ideas,  remain minimalist, non-diegetic ui (health, soul tally)
 ### Wireframes
-_Diagrams show necessary UI in rectangles and text without colour. It's clear what UI is needed and how much on screen real-estate will be required to show it._
