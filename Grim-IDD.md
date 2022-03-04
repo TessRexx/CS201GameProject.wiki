@@ -59,8 +59,7 @@ The agile methodology will be utilised throughout Grim's development process due
 ### Budget:
 There's no budget imposed as Grim will be created using free community versions of both Visual Studio and Unity along with utilizing free assets from Craftpix for character and level design.
 ### Software Supported:
-Visual Studio
-Unity
+Visual Studio IDE (2019 Community Version)   **|**   Unity Game Engine (Version 2021.2.10)
 ![image](https://user-images.githubusercontent.com/85091036/156757073-04cba6dc-a9af-4028-8167-e831ee7a35e9.png)
 [Reference Image](https://devblogs.microsoft.com/visualstudio/save-with-the-unity-pro-visual-studio-professional-bundle/)
 ### Target Audience:
