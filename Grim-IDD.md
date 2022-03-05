@@ -41,13 +41,15 @@ At this time, Grim will be limited to only one platform which will be Windows.
 ### Engine
 Grim will be developed using Unity Game Engine (Version 2021.2.10).
 ### Target Platforms
-Operating System: Windows 10.
+Operating System: Windows 10
 
-Memory: 4GB RAM
+Memory: 2GB RAM
 
-CPU: Intel CPU Core i7
+CPU: Intel Core2 Duo E4500 
  
-GPU: Nvidia GeForce GTX 560
+GPU: GeForce 7300 GT (512 MB)
+
+Storage: 200MB Available Space
 
 ### Primary Programming Language
 C# will be used to develop Grim via the Visual Studio IDE (2019 Community Version).
@@ -70,7 +72,6 @@ The target audience for Grim will be quite broad, appealing to all gender identi
 Recent trends and statistics found online display a large age range of game players from 10-65(at least) and that within New Zealand alone, the average age is 34. With this in mind, the art style and ease of game play should appeal to younger audiences in the learning phases of gaming along with the older demographic who want to enjoy some light-hearted game play at the end of a long day. 
 
 ![image](https://user-images.githubusercontent.com/85091036/156302105-51934386-53bb-4e41-a4b8-a53a6a456520.png)
-
 [Screenshot from Filmora's Global Statistics](https://filmora.wondershare.com/infographic/video-game-trends-and-stats.html) **|** [New Zealand Game Statistics](https://en.wikipedia.org/wiki/Video_games_in_New_Zealand)
 ***
 
@@ -79,21 +80,7 @@ Recent trends and statistics found online display a large age range of game play
 To play Grim, the player will control a Reaper who's goal is to navigate through three unique levels by avoiding traps and defeating hostile creatures along the way. By the end of each level, the player would have needed to find a key that will allow them to move on to a boss fight. Here, they will need to defeat a golem and rescue souls that were previously stolen from them.
 
 ### Mechanisms
-W key to climb up ladders and obstacles
-
-A key to move left
-
-S key to climb down ladders and obstacle
-
-D key to move right
-
-Space Bar to jump  
-
-G key to grab items
-
-Left Click to attack
-
-Esc key to pause/show menu
+![image](https://user-images.githubusercontent.com/85091036/156880336-317adeb5-d70f-417a-bda1-a2352d8323b4.png)
 
 ### Features
 1. Combat: Defeat hostile enemies found throughout each level by attacking them with Reaper's scythe. An attack can be achieved by clicking the left mouse button while within a close proximity to the enemy. Different enemies will require a different amount of attacks to be beaten. For example, Skeleton enemies will take 1 hit, Zombies will take 2 hits, and Ghouls will take 3 hits to defeat.
