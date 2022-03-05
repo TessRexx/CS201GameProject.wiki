@@ -96,5 +96,6 @@ To play Grim, the player will control a Reaper who's goal is to navigate through
 ## UI
 
 ### UI Philosophy
-Colour ideas,  remain minimalist, non-diegetic ui (health, soul tally)
+A theme throughout the concept of Grim has been to keep the game simple and fun for an inclusive demographic. To help implement this, I want to avoid overcrowding elements on the screen to keep the level design and gameplay as the main focus. Health bars, key and soul counters and similar elements will be displayed in a non-diegetic style and kept to the top of the screen as this information will only be beneficial to the player. 
+
 ### Wireframes
