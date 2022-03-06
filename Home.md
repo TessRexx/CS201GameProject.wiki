@@ -6,7 +6,7 @@ Project Name: _"Grim" Game Development_  **|**  Developer Name: _Tess Williams_
 
 ***
 
-## IDD Contents:
+## IDD Contents
 
 * [Executive Summary](https://github.com/TessRexx/CS201GameProject/wiki/Executive-Summary)
 * [Project Parameters](https://github.com/TessRexx/CS201GameProject/wiki/Project-Parameters)
