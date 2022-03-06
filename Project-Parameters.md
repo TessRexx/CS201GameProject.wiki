@@ -16,15 +16,15 @@ Grim will be developed using Unity Game Engine (Version 2021.2.10).
 ***
 
 ### Target Platforms
-Operating System: Windows 10
+**Operating System:** Windows 10
 
-Memory: 2GB RAM
+**Memory:** 2GB RAM
 
-CPU: Intel Core2 Duo E4500 
+**CPU:** Intel Core2 Duo E4500 
  
-GPU: GeForce 7300 GT (512 MB)
+**GPU:** GeForce 7300 GT (512 MB)
 
-Storage: 200MB Available Space
+**Storage:** 200MB Available Space
 
 ***
 
@@ -34,7 +34,7 @@ C# will be used to develop Grim via the Visual Studio IDE (2019 Community Versio
 ***
 
 ### Team Size
-Developer: Tess Williams
+**Developer:** Tess Williams
 
 The developer's role will include both level design, programming, and general oversight of the project scheduling and deadlines.
 
