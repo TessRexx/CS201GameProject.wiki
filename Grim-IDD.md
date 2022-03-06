@@ -19,13 +19,13 @@ Project Name: _"Grim" Game Development_  **|**  Developer Name: _Tess Williams_
 ### Mission Statement
 My goal is to create a fun and light-hearted 2D platform game for a range of age groups to enjoy. 
 ### High Concept
-Initially, I knew I wanted to create a 2D Platform game as I enjoy the often simplistic yet effective art style that comes along with them, but I was stuck on a theme and story that I wanted to follow. I quite like spooky things, so after looking through my previously played platform games and scanning for character inspiration on Craftpix, it finally clicked that I wanted to do something based around the Grim Reaper. Although the Grim Reaper is symbolic of death in many cultures throughout history, I still wanted to maintain a relatively light-hearted environment, hence the concept of Grim was made. 
+Grim is a 2D platform game where the player controls a Reaper who was ambushed by a group of golems who stole the souls they were escorting to the afterlife. 
+The player's goal is to navigate through three unique levels by avoiding traps and defeating hostile creatures along the way. At the end of each level, they will need to defeat a golem and take back a portion of the souls stolen. 
 
 ![image](https://user-images.githubusercontent.com/85091036/156347582-d9a1c47b-8cd9-46cc-9576-f2dabec95d27.png)
 [Platform Inspiration Image: Hollow Knight](https://www.godisageek.com/reviews/hollow-knight-review/)
 
-Grim is a 2D platform game where the player controls a Reaper who was ambushed by a group of golems who stole the souls they were escorting to the afterlife. 
-The player's goal is to navigate through three unique levels by avoiding traps and defeating hostile creatures along the way. At the end of each level, they will need to defeat a golem and take back a portion of the souls stolen. 
+Initially, I knew I wanted to create a 2D Platform game as I enjoy the often simplistic yet effective art style that comes along with them, but I was stuck on a theme and story that I wanted to follow. I quite like spooky things, so after looking through my previously played platform games (such as Hollow Knight, pictured above) and scanning for character inspiration on Craftpix, it finally clicked that I wanted to do something based around the Grim Reaper. Although the Grim Reaper is symbolic of death in many cultures throughout history, I still wanted to maintain a relatively light-hearted environment, hence the concept of Grim was made. 
 
 ### Unique Selling Point
 Grim will contain a range of features from dangerous obstacles, combat with hostile enemies throughout the levels and boss fights to take back your stolen souls. The target audience is quite extensive as this game will be targeted at any user from ages of 13+ due to the constant growth of diversified gamers. 
@@ -69,12 +69,16 @@ Visual Studio IDE (2019 Community Version)
 Unity Game Engine (Version 2021.2.10)
 
 ### Target Audience:
-The target audience for Grim will be quite broad, appealing to all gender identities from the ages of 13+.
-Recent trends and statistics found online display a large age range of game players from 10-65(at least) and that within New Zealand alone, the average age is 34. With this in mind, the art style and ease of game play should appeal to younger audiences in the learning phases of gaming along with the older demographic who want to enjoy some light-hearted game play at the end of a long day. 
+Recent trends and statistics found online display a large age range of game players from 10-65(at least) and that within New Zealand alone, the average age is 34. With this in mind, Grim's target audience has been split into two prominent groups. 
 
 ![image](https://user-images.githubusercontent.com/85091036/156302105-51934386-53bb-4e41-a4b8-a53a6a456520.png)
 
 [Screenshot from Filmora's Global Statistics](https://filmora.wondershare.com/infographic/video-game-trends-and-stats.html) **|** [New Zealand Game Statistics](https://en.wikipedia.org/wiki/Video_games_in_New_Zealand)
+
+The first group will be between the ages of 13 and 21 as the art style and ease of game play should appeal to teenagers who are in the learning phases of gaming. Grim will also appeal to young adults who may want to take a break from their busy study schedules and enjoy a game that allows them to focus on having a fun time, not a hard time. 
+
+The second target demographic will be between the ages of 25 and 36. Around this time, people have usually settled into some form of employment and are starting to invest more time and thought into external hobbies and interests. This is an ideal time to pick up an easy-to-play game with fun graphics so they can unwind for the day or even to reconnect with childhood past-times and find nostalgia within a 2D platform game.
+
 ***
 
 ## Gameplay Overview
@@ -91,7 +95,7 @@ To play Grim, the player will control a Reaper who's goal is to navigate through
 
 3. **Health Bar**: The health bar will be represented by 3 heart containers. These containers will be full at the beginning of each level, however health can be lost if hit by an enemy or struck by a trap. Being hit by general hostile enemies and traps will remove a quarter of a heart container whereas a hit from a level boss will result in half a heart lost. Health can be gained back throughout levels by grabbing any apples found. Apples will restore a quarter of a heart and can be grabbed by tapping the G key. 
 
-4. Puzzles: In order to continue on to the boss fight at the end of each level, the player will be required to locate a hidden key which will unlock the boss room. There will be one key per level which can be grabbed by tapping the G key. If the key has been located, a key icon will be displayed in the top right corner of the players screen for the rest of the level as a reminder that it has been found. 
+4. **Puzzles**: In order to continue on to the boss fight at the end of each level, the player will be required to locate a hidden key which will unlock the boss room. There will be one key per level which can be grabbed by tapping the G key. If the key has been located, a key icon will be displayed in the top right corner of the players screen for the rest of the level as a reminder that it has been found. 
 
 ***
 
