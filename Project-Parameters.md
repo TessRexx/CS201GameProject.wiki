@@ -1,11 +1,20 @@
 ### Constraints
 At this time, Grim will be limited to only one platform which will be Windows.
+
+***
+
 ### Project Duration
 24.02.22 - 14.04.22  **|**  This includes the proposal as well as the design and prototype. 
 ### Alpha Due
 14.04.22 **|**  A working prototype will be provided by this date. 
+
+***
+
 ### Engine
 Grim will be developed using Unity Game Engine (Version 2021.2.10).
+
+***
+
 ### Target Platforms
 Operating System: Windows 10
 
@@ -17,20 +26,36 @@ GPU: GeForce 7300 GT (512 MB)
 
 Storage: 200MB Available Space
 
+***
+
 ### Primary Programming Language
 C# will be used to develop Grim via the Visual Studio IDE (2019 Community Version).
+
+***
+
 ### Team Size
 Developer: Tess Williams
 
 The developer's role will include both level design, programming, and general oversight of the project scheduling and deadlines.
+
+***
+
 ### Project Methodology
 The agile methodology will be utilised throughout Grim's development process due to its adaptable increments.
+
+***
+
 ### Budget
 There's no budget imposed as Grim will be created using free community versions of both Visual Studio and Unity along with utilizing free assets from Craftpix for character and level design.
+
+***
+
 ### Software Supported
 Visual Studio IDE (2019 Community Version)
 
 Unity Game Engine (Version 2021.2.10)
+
+***
 
 ### Target Audience
 Recent trends and statistics found online display a large age range of game players from 10-65(at least) and that within New Zealand alone, the average age is 34. With this in mind, Grim's target audience has been split into two prominent groups. 
