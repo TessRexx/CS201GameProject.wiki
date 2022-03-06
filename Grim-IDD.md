@@ -77,7 +77,7 @@ Recent trends and statistics found online display a large age range of game play
 
 The first group will be between the ages of 13 and 21 as the art style and ease of game play should appeal to teenagers who are in the learning phases of gaming. Grim will also appeal to young adults who may want to take a break from their busy study schedules and enjoy a game that allows them to focus on having a fun time, not a hard time. 
 
-The second target demographic will be between the ages of 25 and 36. Around this time, people have usually settled into some form of employment and are starting to invest more time and thought into external hobbies and interests. This is an ideal time to pick up an easy-to-play game with fun graphics so they can unwind for the day or even to reconnect with childhood past-times and find nostalgia within a 2D platform game.
+The second target demographic will be between the ages of 25 and 36 as around this age, people have usually settled into some form of employment and are starting to invest more time and thought into external hobbies and interests. This is an ideal time to pick up an easy-to-play game with fun graphics so that they can unwind for the day or so that they can reconnect with childhood past-times and find nostalgia within a 2D platform game.
 
 ***
 
